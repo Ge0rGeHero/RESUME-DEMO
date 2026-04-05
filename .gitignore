@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Linting and formatting
+.ruff_cache/
+.mypy_cache/
+
+# Environment variables
+.env
+
+# Authentication and credentials
+auth.json
+credentials.json
+*.pem
+*.key
+
+# Data directories
+jd_data/
+output_data/
+rag_database/
+results/
+USER_DATA/
+
+# User uploaded files
+*.pdf
+*.doc
+*.docx
+
+# OpenCode configuration
+.opencode/
+
+# Test artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
